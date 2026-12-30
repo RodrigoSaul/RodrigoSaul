@@ -1,7 +1,7 @@
 <h1 align="center">Ing. Rodrigo Saúl Hipólito Pérez</h1>
 
 <p align="center">
-Data & Analytics | Software Engineering | SAP 
+Data Science & Analytics | Software Engineering | SAP 
 </p>
 
 ## Sobre mí

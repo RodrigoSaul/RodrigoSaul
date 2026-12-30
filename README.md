@@ -6,14 +6,10 @@ Data & Analytics | Software Engineering | SAP
 
 ## Sobre mí
 
-Ingeniero en Computación con enfoque en análisis de datos, modelado estadístico y automatización de procesos.  
+Ingeniero en Computación con enfoque en ciencia de datos, análisis de datos, modelado estadístico y automatización de procesos.  
 Experiencia en la integración y transformación de bases de datos complejas, así como en el desarrollo de soluciones orientadas a la planeación y toma de decisiones.
 
-He participado en proyectos relacionados con el análisis de demanda, pronóstico de insumos y optimización de procesos, aplicando técnicas de análisis de datos y modelos predictivos para generar escenarios de planeación.
-
-Mi trabajo se enfoca en convertir información operativa en herramientas analíticas que permitan mejorar la eficiencia, el control y la gestión de recursos, particularmente en entornos del sector salud.
-
----
+--
 
 ##  Tecnologías
 
